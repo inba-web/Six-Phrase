@@ -1,0 +1,21 @@
+package PROBLEMS;
+class Node{
+    int data;
+    Node next;
+}
+public class DSA {
+    public static void main(String[] args) {
+        
+    Node node1 = new Node();
+    Node node2 = new Node();
+    Node node3 = new Node();
+    node1.data = 10;
+    node2.data = 20;
+    node3.data = 30;
+
+    node1.next = node2;
+    node2.next = node3;
+    System.out.println(node1.next.next.data);
+
+}
+}
