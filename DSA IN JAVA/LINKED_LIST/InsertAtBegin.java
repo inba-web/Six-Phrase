@@ -15,7 +15,7 @@ public class InsertAtBegin {
         Node temp = head;
         System.out.println("Node Elements :");
         while (temp != null) {
-            System.out.print(temp.data + " ");
+            System.out.print(temp.data + "->");
             temp = temp.next;
         }
         System.out.println();
@@ -25,6 +25,11 @@ public class InsertAtBegin {
         Node newNode = new Node(data);
         newNode.next = head;
         head = newNode;
+    }
+
+    static void InsertAtEnd(int data){
+        Node newNoode = new Node(data);
+        
     }
 
     public static void main(String[] args) {
